@@ -1,4 +1,4 @@
-# Checklist de adocao 12 Factor App — atividade para o dia a dia
+# Checklist de adoção 12 Factor App
 
 Use este checklist para avaliar **uma aplicação real do seu contexto de trabalho**. Não é avaliação: é um mapa de conversa honesta e próximos passos.
 
